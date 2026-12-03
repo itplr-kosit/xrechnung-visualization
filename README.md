@@ -25,6 +25,10 @@ These components are not software solutions but merely represent optional buildi
 Please also note that only the structured, machine-readable format (XML) is considered the original invoice that must be archived in accordance with legal requirements.
 Visualizations generated from an XRechnung are NOT valid instances of XRechnung. They aim to improve readability by the human eye and are NOT meant to serve as formats for long-term archiving.
 
+##Security Considerations
+
+When implementing the visualization component, developers should ensure that appropriate security measures are in place. This includes following established security best practices for the intended deployment environment.
+For web deployments, for example, a properly configured Content Security Policy (CSP) should be used. CSP helps mitigate risks such as cross-site scripting (XSS) by restricting which resources may be loaded and by preventing browsers from executing inline JavaScript when configured correctly.
 
 This GitHub repository is only a mirror of our [GitLab project repository](https://projekte.kosit.org/xrechnung/xrechnung-visualization).
 
