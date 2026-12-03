@@ -12,6 +12,7 @@ This release is compatible with XRechnung 3.0
 
 * Test file for JavaScript code injection in BT-125 "Attached document" (PDF)
 * Test file for JavaScript code injection in BT-124
+* Security note to readme.md
 
 ### Fixed
 
