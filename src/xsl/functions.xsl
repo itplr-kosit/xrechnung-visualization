@@ -148,4 +148,10 @@
     </xsl:choose>
   </xsl:function>
 
+  <!-- Replaces characters that should not appear in a common filename with _ -->
+  <xsl:function name="xrf:safe-filename" as="xs:string">
+    <xsl:param name="filename" as="xs:string"/>
+    <xsl:sequence select="replace($filename, '[^\p{L}0-9.-]', '_')"/>    
+  </xsl:function>
+
 </xsl:stylesheet>
