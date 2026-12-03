@@ -2140,9 +2140,16 @@
           <xsl:value-of select="xrf:_('xr:External_document_location')" />:
         </div>
         <div data-title="BT-124" class="BT-124 boxdaten wert">
-          <a href="{xr:External_document_location}" target="_blank">
-            <xsl:value-of select="xr:External_document_location" />
-          </a>
+          <xsl:choose>
+            <xsl:when test="matches(xr:External_document_location, '^https?://', 'i')">
+              <a href="{xr:External_document_location}" target="_blank">
+                <xsl:value-of select="xr:External_document_location" />
+              </a>              
+            </xsl:when>
+            <xsl:otherwise>
+              <xsl:value-of select="xr:External_document_location" />
+            </xsl:otherwise>
+          </xsl:choose>
         </div>
       </div>
         
