@@ -18,6 +18,8 @@ This release is compatible with XRechnung 3.0
 * Filename of an embedded attachment (BT-125) is sanitized before storing into PDF to prevent possible JS injection (see FOP bug [FOP-3371](https://issues.apache.org/jira/browse/FOP-3371))
 * Links to external documents are generated only for HTTP/HTTPS URLs. Other URLs are not turned into HTML links to prevent possible JS injection
 
+We thank Laurens Bakker (Allgäuer Treuhand WP-/StB-Gesellschaft) for responsibly reporting these security issues.
+
 ## v2026-10-13
 
 This release is compatible with XRechnung 3.0
