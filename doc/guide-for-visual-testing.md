@@ -55,6 +55,8 @@ Expectation:
 
 ## Additional Supporting Documents
 * `additional-supporting-documents-xss_ubl.xml`
+* `additional-supporting-documents-pdfxss_ubl.xml`
+* `test-bt-124-xss_ubl.xml`
 
 Expectation:
-* Browser dialog should not open when klicking button "Öffnen"/"Open" to access attached documents 
+* Browser dialog should not open when klicking button "Öffnen"/"Open" to access attached documents
