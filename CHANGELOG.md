@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## v2026-12-03
+
+This release is compatible with XRechnung 3.0
+
+### Added
+
+* Test file for JavaScript code injection in BT-125 "Attached document" (PDF)
+
+### Fixed
+
+* Filename of an embedded attachment (BT-125) is sanitized before storing into PDF to prevent possible JS injection (see FOP bug [FOP-3371](https://issues.apache.org/jira/browse/FOP-3371))
+
 ## v2026-10-13
 
 This release is compatible with XRechnung 3.0
